@@ -2,7 +2,6 @@ schema_version: 1
 
 context:
   version: "0.3.2"
-  python_min: "3.11"
 
 package:
   name: cmweather
@@ -33,6 +32,9 @@ tests:
   - python:
       imports:
         - cmweather
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
       pip_check: true
 
 about:
